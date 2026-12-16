@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+Both notebooks train a custom Transformer and a BERT model on token-level targets. The combined dataset requires a consistent boundary and entity label scheme. Compare matching architectures within each corpus setting, then check which entity classes account for changes between the PEYMA-only and combined runs.
+
 ## Results and examples
 
 Interpret per-entity scores and span examples in the context of each split and label mapping.
@@ -26,6 +30,10 @@ Interpret per-entity scores and span examples in the context of each split and l
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
 PyTorch, transformers and the notebook's evaluation packages. Obtain PEYMA and ARMAN label/token files through the course dataset archive or their authorized sources.
+
+## Data access
+
+See the original [PEYMA corpus paper](https://arxiv.org/abs/1801.09936), the [ArmanPersoNERCorpus paper](https://aclanthology.org/L18-1701/) and the [Hooshvare Lab dataset links](https://hooshvare.github.io/docs/datasets/ner). Use the exact splits and label files referenced by each notebook.
 
 ## Submitted artifacts
 

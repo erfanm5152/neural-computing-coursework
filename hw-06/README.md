@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+DCGAN supplies a convolutional baseline. The conditional variant supplies a class label with the noise input. WGAN-GP replaces the discriminator objective with a critic and adds a gradient penalty. The anomaly section uses a different objective and dataset, so read its reconstruction and anomaly evidence independently of generation quality.
+
 ## Results and examples
 
 Use generated image grids with the quantitative metrics and read the MNIST anomaly experiment independently of CIFAR-10 generation.
@@ -28,6 +32,10 @@ Open the submitted notebook in Jupyter or Colab. Install its imported dependenci
 PyTorch, torchvision, scikit-learn, NumPy and plotting libraries. Use the dataset-loading cells and a GPU for full training.
 
 The notebook copy includes the source cells and starts with cleared outputs.
+
+## Data access
+
+The generative comparisons use [CIFAR-10](https://cave.cs.toronto.edu/kriz/cifar.html). The anomaly experiment uses [MNIST](https://www.tensorflow.org/datasets/catalog/mnist).
 
 ## Submitted artifacts
 

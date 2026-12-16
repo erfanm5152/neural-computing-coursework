@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+Perceptron updates follow misclassified examples, while Adaline updates use a continuous prediction error. Once the original features cannot separate the classes, the second-order and RBF mappings expose different decision surfaces. Compare the pattern of errors before and after changing the feature map.
+
 ## Results and examples
 
 Inspect classification regions and learning curves. The plots show how changing the feature mapping changes the decision boundary.

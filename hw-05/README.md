@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+The preprocessing pipeline maps a Persian email to a token sequence and pads or truncates it to the chosen length. The RNN, LSTM and bidirectional settings vary how they summarize context. The CNN–LSTM variants first collect local sequence patterns before recurrent aggregation. Compare sensitivity with the same split and classification threshold.
+
 ## Results and examples
 
 Compare validation and test metrics for the matching model setting. The final analysis discusses example classification errors.
@@ -28,6 +32,10 @@ Open the submitted notebook in Jupyter or Colab. Install its imported dependenci
 PyTorch, pandas, NumPy and scikit-learn. Follow the notebook to obtain the labeled messages.
 
 The notebook copy includes the source cells and starts with cleared outputs.
+
+## Data access
+
+The notebook obtains emails.csv through the uploader's [Persian Spam Email dataset on Kaggle](https://www.kaggle.com/datasets/mohamad1dehqani/persian-spam-email).
 
 ## Submitted artifacts
 

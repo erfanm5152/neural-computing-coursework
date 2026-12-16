@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+Each example maps to the SOM unit whose weight vector is closest, and neighboring units learn from the same example. The map views show different properties, including occupancy and neighborhood distances. Compare the hierarchical refinement and the PCA/t-SNE views by what structure they preserve rather than by matching coordinate scales.
+
 ## Results and examples
 
 Map plots are evidence of neighborhood patterns. Compare the representation and the clustering objective separately.
@@ -26,6 +30,10 @@ Map plots are evidence of neighborhood patterns. Compare the representation and 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
 NumPy, pandas, scikit-learn and plotting dependencies. Follow the notebook setup and dataset cells.
+
+## Data access
+
+The run reads bank-additional.csv from [UCI Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing). Use the matching bank-additional release to preserve the feature schema.
 
 ## Submitted artifacts
 

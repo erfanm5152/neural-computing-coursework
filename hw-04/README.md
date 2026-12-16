@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+Depth, dropout, weight decay and normalization are separate experimental variables. Compare training and validation curves to distinguish optimization effects from generalization. Grad-CAM localizes influential spatial regions for a chosen class score. Use it alongside the actual class and the prediction when examining an error.
+
 ## Results and examples
 
 Use learning curves to evaluate training and Grad-CAM as a localization example for individual predictions.
@@ -26,6 +30,10 @@ Use learning curves to evaluate training and Grad-CAM as a localization example 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
 PyTorch, torchvision, NumPy and plotting dependencies. The notebook contains the image dataset setup.
+
+## Data access
+
+The CNN experiments load [CIFAR-10](https://cave.cs.toronto.edu/kriz/cifar.html) through torchvision.
 
 ## Submitted artifacts
 
