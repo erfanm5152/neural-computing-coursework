@@ -21,6 +21,8 @@ flowchart LR
 
 Each example maps to the SOM unit whose weight vector is closest, and neighboring units learn from the same example. The map views show different properties, including occupancy and neighborhood distances. Compare the hierarchical refinement and the PCA/t-SNE views by what structure they preserve rather than by matching coordinate scales.
 
+![Illustration of how the best-matching unit and neighboring map units learn](som-learning-step.png)
+
 ## Results and examples
 
 Map plots are evidence of neighborhood patterns. Compare the representation and the clustering objective separately.

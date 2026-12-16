@@ -21,6 +21,8 @@ flowchart LR
 
 Both notebooks train a custom Transformer and a BERT model on token-level targets. The combined dataset requires a consistent boundary and entity label scheme. Compare matching architectures within each corpus setting, then check which entity classes account for changes between the PEYMA-only and combined runs.
 
+![Illustration of preparing aligned token labels before comparing the two NER models](entity-alignment.png)
+
 ## Results and examples
 
 Interpret per-entity scores and span examples in the context of each split and label mapping.
