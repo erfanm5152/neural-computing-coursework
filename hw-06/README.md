@@ -25,6 +25,12 @@ DCGAN supplies a convolutional baseline. The conditional variant supplies a clas
 
 Use generated image grids with the quantitative metrics and read the MNIST anomaly experiment independently of CIFAR-10 generation.
 
+### Calculate one GANomaly score
+
+![Original latent vector and two reconstructed vectors with their mean absolute differences](ganomaly-latent-score.png)
+
+For each image, the submitted scoring function compares the latent encoding of the input with the encoding of the reconstruction. It averages absolute differences across the latent coordinates. The invented close reconstruction in the figure gives 0.025, while the distant reconstruction gives 0.300. Larger scores indicate a larger latent mismatch. Use the archived MNIST experiment to interpret a threshold or an ROC curve. The CIFAR-10 generation sections use visual samples and their own quality comparisons.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.

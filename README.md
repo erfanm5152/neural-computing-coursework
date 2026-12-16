@@ -15,12 +15,16 @@ Eight assignments spanning classical neural models, representation learning, dee
 
 The notebooks contain the coursework source and start with cleared outputs. Supply the original inputs from your authorized local copy or the linked public sources. The examples here use invented inputs or aggregate evaluation results.
 
+## Interpret the outputs
+
+[Homework 6](hw-06/README.md#calculate-one-ganomaly-score) works through the latent score used for anomaly detection. [Homework 8](hw-08/) includes a schema and reference output for interpreting the text-to-SQL experiment.
+
 ## Dataset links
 
-- [Exercise 02 data and access notes](hw-02/#data-access)
-- [Exercise 03 data and access notes](hw-03/#data-access)
-- [Exercise 04 data and access notes](hw-04/#data-access)
-- [Exercise 05 data and access notes](hw-05/#data-access)
-- [Exercise 06 data and access notes](hw-06/#data-access)
-- [Exercise 07 data and access notes](hw-07/#data-access)
-- [Exercise 08 data and access notes](hw-08/#data-access)
+- [Exercise 02 data and access notes](hw-02/README.md#data-access)
+- [Exercise 03 data and access notes](hw-03/README.md#data-access)
+- [Exercise 04 data and access notes](hw-04/README.md#data-access)
+- [Exercise 05 data and access notes](hw-05/README.md#data-access)
+- [Exercise 06 data and access notes](hw-06/README.md#data-access)
+- [Exercise 07 data and access notes](hw-07/README.md#data-access)
+- [Exercise 08 data and access notes](hw-08/README.md#data-access)
