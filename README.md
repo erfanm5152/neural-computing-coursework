@@ -28,3 +28,5 @@ The notebooks contain the coursework source and start with cleared outputs. Supp
 - [Exercise 06 data and access notes](hw-06/README.md#data-access)
 - [Exercise 07 data and access notes](hw-07/README.md#data-access)
 - [Exercise 08 data and access notes](hw-08/README.md#data-access)
+
+[Synthetic email preprocessing](hw-05/README.md#synthetic-email-preprocessing).

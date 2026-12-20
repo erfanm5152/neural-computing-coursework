@@ -23,8 +23,6 @@ A natural-language question is paired with the schema for its own database. The 
 
 ![Illustrative text-to-SQL example with a schema and a generated query](schema-grounding.png)
 
-## Results and examples
-
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.

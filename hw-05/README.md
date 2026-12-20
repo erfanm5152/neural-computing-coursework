@@ -40,3 +40,7 @@ The notebook obtains emails.csv through the uploader's [Persian Spam Email datas
 ## Submitted artifacts
 
 - [notebook.ipynb](notebook.ipynb)
+
+### Synthetic email preprocessing
+
+The invented subject 'کتاب فردا' can be encoded as the example token IDs 4 and 7. Using zero for the padding token and post-padding to length four gives [4, 7, 0, 0]. The numeric IDs are illustrative. Use the trained tokenizer and the notebook's selected sequence length for model evaluation.
